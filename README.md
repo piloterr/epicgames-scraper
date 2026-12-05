@@ -151,7 +151,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `title` | string |  |
 | `currency` | string |  |
 | `price_display` | string |  |
-| `compare_at_price` | object |  |
+| `compare_at_price` | null |  |
 
 ## Epic Games Search API
 
@@ -281,9 +281,9 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].title` | string |  |
 | `results[].currency` | string |  |
 | `results[].price_display` | string |  |
-| `results[].compare_at_price` | object |  |
+| `results[].compare_at_price` | null |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 | `pagination.total_pages` | integer |  |
