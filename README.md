@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Epic Games Product API](#epic-games-product-api) | `/v2/epicgames/product` | 2 | Get an Epic Games Store game from its URL or slug, including the price shown on the page. |
-| [Epic Games Search API](#epic-games-search-api) | `/v2/epicgames/search` | 2 | Search the Epic Games Store by keyword and return game cards with the price shown on the page. |
+| [Epic Games Product API](#epic-games-product-api) | `/v2/epicgames/product` | 200 | Get an Epic Games Store game from its URL or slug, including the price shown on the page. |
+| [Epic Games Search API](#epic-games-search-api) | `/v2/epicgames/search` | 200 | Search the Epic Games Store by keyword and return game cards with the price shown on the page. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Get an Epic Games Store game from its URL or slug, including the price shown on the page.
 
-`GET | POST https://api.piloterr.com/v2/epicgames/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/epicgames/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -157,7 +157,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search the Epic Games Store by keyword and return game cards with the price shown on the page.
 
-`GET | POST https://api.piloterr.com/v2/epicgames/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/epicgames/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -331,7 +331,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/epicgames/product` **2**, `/v2/epicgames/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/epicgames/product` **200**, `/v2/epicgames/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Epic Games API return?
 
